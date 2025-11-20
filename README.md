@@ -1,1 +1,2 @@
-# Exercicos_Js_Estrutura_de_Dados_Matrizes07
+# Lista-07-de-Exercicios-Estrutura-de-Dados-Matriz
+Exercicios realizados utilizando as tecnologias HTML, CSS e JS 
