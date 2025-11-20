@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #090808;
+    background-color: #359ab0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -21,7 +21,7 @@ body {
 }
 
 .centro h1 {
-    color: #e2e557;
+    color: #000000;
     
 }
 
